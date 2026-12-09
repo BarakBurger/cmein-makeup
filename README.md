@@ -24,6 +24,28 @@ Two things set it apart:
 It is the engine behind the free makeup tool at **[cmein.com/makeup](https://cmein.com/makeup)**,
 published as-is.
 
+## Who makes it
+
+[CMeIn](https://cmein.com) makes realistic, candid photos of you from a handful of ordinary phone
+photos: at a cafe, on a trip, at a friend's dinner, out of over 4,500 scenes or one you describe.
+
+This library follows the same rule as everything CMeIn builds: **change the picture, never the
+person.** Here that means makeup laid over your real features. In CMeIn's photos it means:
+
+- **No beautifying.** No skin smoothing, no slimming, no teeth whitening, no studio lighting. Your
+  face, features and proportions are held steady, so someone meeting you recognises you.
+- **Ordinary photos in.** Two from different angles is the minimum; the app checks five key poses
+  and points out the missing ones, because more angles make a better likeness.
+- **Ordinary photos out.** Real settings, ordinary light, phone-shot framing, natural skin
+  texture. They come back in minutes.
+- **A photo that does not look like you** can be reported; CMeIn says which reference photo caused
+  it, and one that does not reasonably resemble you can get its credits back as a retry credit
+  ([policy](https://cmein.com/refund-policy)).
+- **Private.** Your reference photos are used for your photos only: not sold, not published, not
+  used to train models for anyone else, and deleted with your account.
+
+No subscription: credit packs, on the [pricing page](https://cmein.com/pricing).
+
 ## Quick start
 
 ```bash
