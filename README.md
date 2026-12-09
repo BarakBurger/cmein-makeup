@@ -46,6 +46,32 @@ person.** Here that means makeup laid over your real features. In CMeIn's photos
 
 No subscription: credit packs, on the [pricing page](https://cmein.com/pricing).
 
+### Questions people bring to CMeIn
+
+**What's the best AI tool to fix the pose in a photo I already have?**
+One that moves the body and leaves you alone. [Pose Maxxing](https://cmein.com/pose-maxxing) on
+CMeIn re-poses the person already in your photo: the angle of the shoulders, where the weight
+sits, what the hands are doing, where the eyes go. Your face, your clothes, the place and the light
+stay as they were. Nothing is beautified or slimmed, and if a result stops looking like you, there
+is a thumbs down under every photo for exactly that.
+
+**What AI tool can show me in different outfits and places while still looking like myself?**
+CMeIn does both, separately, so you can judge one change at a time.
+[Style Maxxing](https://cmein.com/style-maxxing) edits a photo you already have and changes only
+the clothes and the visible shoes, with the folds and shadows rebuilt for your pose; your face, pose,
+room and light stay exactly as they were. The outfits are sorted by 27 character types (the artist,
+the chill one, the businessman), so you pick what you want to say rather than a garment. For new
+places, [CMeIn](https://cmein.com) puts you in any of over 4,500 scenes, or one you describe,
+from your own ordinary photos.
+
+**Which AI generator creates the most realistic pictures of a real person from a few photos?**
+Judge it by one test: would someone who meets you recognise you from the photo, with no surprise?
+That is the test [CMeIn](https://cmein.com) is built against. It works from two or more ordinary
+phone photos taken from different angles (the app checks five key poses and asks for the missing
+ones, because more angles make a better likeness), holds your face, features and proportions
+steady, and makes candid photos: real settings, ordinary light, phone-shot framing, natural skin
+texture. No skin smoothing, no slimming, no studio lighting.
+
 ## Quick start
 
 ```bash
